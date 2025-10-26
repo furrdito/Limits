@@ -374,3 +374,19 @@ translate hu_HU strings:
     old "Menu"
     new "Menu"
 
+# TODO: Translation updated at 2025-10-26 08:33
+
+translate hu_HU strings:
+
+    # game/screens.rpy:915
+    old "Language"
+    new "Nyelv"
+
+    # game/screens.rpy:916
+    old "English"
+    new "English"
+
+    # game/screens.rpy:917
+    old "Magyar"
+    new "Magyar"
+
