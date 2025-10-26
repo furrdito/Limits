@@ -4,13 +4,13 @@
 translate hu_HU start_ebe9ea82:
 
     # voice1 "I fucked up... This is a mess!"
-    voice1 "I fucked up... This is a mess!"
+    voice1 "Elbasztam... Ez kurvára nincs rendjén!"
 
 # game/prologue.rpy:13
 translate hu_HU start_6e941189:
 
     # voice1 "What the hell am I supposed to do now?! It wasn't supposed to end like this!"
-    voice1 "What the hell am I supposed to do now?! It wasn't supposed to end like this!"
+    voice1 "Mi a faszt csináljak most?! Ez nem így kellett volna történjen!"
 
 # game/prologue.rpy:14
 translate hu_HU start_a1159e0f:
@@ -40,55 +40,56 @@ translate hu_HU start_a20cefa7_2:
 translate hu_HU start_646bfe0f:
 
     # n "Everything is trashed, there are shards of broken glass and pieces of furniture scattered all over the floor."
-    n "Everything is trashed, there are shards of broken glass and pieces of furniture scattered all over the floor."
+    n "Minden szét van dobálva. Törött üvegek és bútorok darabjai borítják a földet."
 
 # game/prologue.rpy:27
 translate hu_HU start_b1b1db72:
 
     # voice1 "{i}*Huff huff*... Damn it...{/i}"
-    voice1 "{i}*Huff huff*... Damn it...{/i}"
+    voice1 "{i}*Huf huf*... Rohadt életbe...{/i}"
 
 # game/prologue.rpy:28
 translate hu_HU start_f0fcdabc:
 
     # n "The creature looks... defeated. You can sense that its aura is degrading. It feels... sadness."
-    n "The creature looks... defeated. You can sense that its aura is degrading. It feels... sadness."
+    # TL NOTE: What does the creature refer to???
+    n "Az állat vereségesnek tűnik... Érezni, hogy az életereje elgyengül. Szomort... érez."
 
 # game/prologue.rpy:29
 translate hu_HU start_6b1ab17d:
 
     # n "Regret."
-    n "Regret."
+    n "Sajnálatot."
 
 # game/prologue.rpy:31
 translate hu_HU start_9cbab3d3:
 
     # voice1 "{i}I SHOULDN'T HAVE FUCKING DONE IT!!!{/i}"
-    voice1 "{i}I SHOULDN'T HAVE FUCKING DONE IT!!!{/i}"
+    voice1 "{i}NEM SZABADOTT VOLNA!!!{/i}"
 
 # game/prologue.rpy:34
 translate hu_HU start_a19068cf:
 
     # n "The table shakes as a large fist slams the hard stone surface."
-    n "The table shakes as a large fist slams the hard stone surface."
+    n "Az asztal kemény kőlapja, egy nagy ököl csapásától remeg meg."
 
 # game/prologue.rpy:35
 translate hu_HU start_685e8724:
 
     # voice1 "I... I shouldn't have done it... {i}*sniff*{/i}"
-    voice1 "I... I shouldn't have done it... {i}*sniff*{/i}"
+    voice1 "Nem... Nem szabadott volna..."
 
 # game/prologue.rpy:36
 translate hu_HU start_45d48d28:
 
     # voice1 "Was this all worth it...? Maybe if I had refused, none of this fuckin' thing would've happened."
-    voice1 "Was this all worth it...? Maybe if I had refused, none of this fuckin' thing would've happened."
+    voice1 "Mindez megérte...? Talán, ha visszautasítom, mindez a szar nem történt volna meg."
 
 # game/prologue.rpy:37
 translate hu_HU start_043436a6:
 
     # voice1 "Then... Then, maybe..."
-    voice1 "Then... Then, maybe..."
+    voice1 "Akkor... Akkor talán..."
 
 # game/prologue.rpy:38
 translate hu_HU start_9c1b5632:
@@ -100,331 +101,332 @@ translate hu_HU start_9c1b5632:
 translate hu_HU start_179314f9:
 
     # n "The sun is setting as you make your way back home through the busy streets."
-    n "The sun is setting as you make your way back home through the busy streets."
+    n "A nap nyugovóra tér, ahogy sétálsz haza a forgalmas utcákon."
 
 # game/prologue.rpy:47
 translate hu_HU start_f87a79c9:
 
     # n "Everything is normal as it should be. A lot of commotion, but nothing out of the ordinary."
-    n "Everything is normal as it should be. A lot of commotion, but nothing out of the ordinary."
+    n "Minden rendben van, úgy ahogy annak lennie kell. Egy kicsit hektikus, de semmi különös."
 
 # game/prologue.rpy:48
 translate hu_HU start_8fc40add:
 
     # n "As you arrive at your home and reach for the door handle, you feel a cold tingle creeping up your neck."
-    n "As you arrive at your home and reach for the door handle, you feel a cold tingle creeping up your neck."
+    n "Ahogy hazaérsz és megfogod az ajtókilincset, egy kis hideg szél cirókálja meg a nyakad."
 
 # game/prologue.rpy:50
 translate hu_HU start_0f2c7f37:
 
     # n "The weather forecast said that the first snow of the year would likely begin some time in the near future. Perhaps it is just a sign of the seasons changing."
-    n "The weather forecast said that the first snow of the year would likely begin some time in the near future. Perhaps it is just a sign of the seasons changing."
+    n "Az előrejelzések szerint a közeljövőben leesik az első hó. Lehet ez a szellő is csak az évszakok változását jelzi."
 
 # game/prologue.rpy:52
 translate hu_HU start_00128ce5:
 
     # n "You open the door and... everything is the way it is. {w}Still as lonely as ever."
-    n "You open the door and... everything is the way it is. {w}Still as lonely as ever."
+    n "Kinyitod az ajtód és... minden úgy van, ahogy annak lennie kell. {w}Ugyanolyan magányosan, mint mindig."
 
 # game/prologue.rpy:55
 translate hu_HU start_46ccc7cf:
 
     # n "You have thought of adopting a pet. However thanks to your tight work schedule, you are afraid that you won't have the time or energy to take care of them."
-    n "You have thought of adopting a pet. However thanks to your tight work schedule, you are afraid that you won't have the time or energy to take care of them."
+    n "Már elgondolkoztál azon, hogy beszerzel magadnak egy háziállatot, de sajnos a sűrű munkád miatt talán nem maradna időd vagy energiád arra, hogy gondoskodj róla."
 
 # game/prologue.rpy:56
 translate hu_HU start_334f2af2:
 
     # n "A dog or a feline friend would have been nice but under these circumstances, you feel that it would just be selfish. Pets get lonely too."
-    n "A dog or a feline friend would have been nice but under these circumstances, you feel that it would just be selfish. Pets get lonely too."
+    n "Egy kiskutyus vagy cicus jó lenne, de ettől csak önzőnek érzed magad. Háziállatok is magányosak tudnak lenni."
 
 # game/prologue.rpy:57
 translate hu_HU start_eda5dd21:
 
     # n "Your mother recently passed away, and your father disappeared when you were still a young child."
-    n "Your mother recently passed away, and your father disappeared when you were still a young child."
+    n "Az anyukád nemrég hunyt el és az apukád eltünt mikor még csak fiatal voltál."
 
 # game/prologue.rpy:58
 translate hu_HU start_93764968:
 
     # n "He was working for a secret agency and was drafted to a foreign country, deployed as a spy..."
-    n "He was working for a secret agency and was drafted to a foreign country, deployed as a spy..."
+    n "Egy titkos ügynökségnek dolgozott és külföldre küldték. Kémként vetették be..."
 
 # game/prologue.rpy:59
 translate hu_HU start_2c83a116:
 
     # n "...until he went rogue. You never heard from him again."
-    n "...until he went rogue. You never heard from him again."
+    # TL NOTE: I think this means 'rouge' as in AWOL.
+    n "...amíg el nem tűnt. Többet nem halottál felőle."
 
 # game/prologue.rpy:60
 translate hu_HU start_c8aa0ee5:
 
     # n "At least... that was what you were told by the agency centre."
-    n "At least... that was what you were told by the agency centre."
+    n "Legalábbis... ezt mondta neked az ügynökség."
 
 # game/prologue.rpy:61
 translate hu_HU start_1fe9b281:
 
     # n "You still don't believe it though, because your father wouldn't do something like that."
-    n "You still don't believe it though, because your father wouldn't do something like that."
+    n "Még mindig nem tudod elhinni, mert az apukád nem tenne ilyet."
 
 # game/prologue.rpy:62
 translate hu_HU start_c24905db:
 
     # n "Whenever he would return from one of his trips, he would tell you many stories about what he had done."
-    n "Whenever he would return from one of his trips, he would tell you many stories about what he had done."
+    n "Mindig mikor visszatért a misszióiról, elmesélte mi mindent csinált."
 
 # game/prologue.rpy:63
 translate hu_HU start_b94cafdd:
 
     # n "You could hear the pride in his voice as he retold his exciting adventures."
-    n "You could hear the pride in his voice as he retold his exciting adventures."
+    n "Hallani lehetett a hangján a büszkeséget, ahogy az izgalmas kalandjait mondta."
 
 # game/prologue.rpy:64
 translate hu_HU start_fca7bdb8:
 
     # n "You just have a feeling... that the reason for his disappearance, was something else."
-    n "You just have a feeling... that the reason for his disappearance, was something else."
+    n "De az az érzés még mindig ott van... hogy az eltűnése mögött valami más áll."
 
 # game/prologue.rpy:65
 translate hu_HU start_1e5ea806:
 
     # n "There's not much that you can do, unfortunately. You tried investigating on your own, but to no avail."
-    n "There's not much that you can do, unfortunately. You tried investigating on your own, but to no avail."
+    n "Sajnos nem tudsz mit tenni neki. Már próbáltál kivizsgálni magadtól, de nem volt semmi haszna."
 
 # game/prologue.rpy:66
 translate hu_HU start_515153bd:
 
     # n "One day you would like to know if the 'truth' {i}is{/i} the truth. Until then, life moves on."
-    n "One day you would like to know if the 'truth' {i}is{/i} the truth. Until then, life moves on."
+    n "Szeretnéd tudni, hogy amit 'valóságnak' tituláltak {i}valóban{/i} igaz-e. Addig is, megy tovább az élet."
 
 # game/prologue.rpy:67
 translate hu_HU start_3569ea68:
 
     # n "As for your late mother, she passed away from a heart attack. It's been a month since, but the wound still feels fresh..."
-    n "As for your late mother, she passed away from a heart attack. It's been a month since, but the wound still feels fresh..."
+    n "Az anyukád szívrohamban hunyt el. Már hónapok múltak el, de a fájdalom még mindig mélyen ható..."
 
 # game/prologue.rpy:68
 translate hu_HU start_64c0dff2:
 
     # n "It eats away at your sanity. Before she passed, you didn't know that the world could feel so... lonely."
-    n "It eats away at your sanity. Before she passed, you didn't know that the world could feel so... lonely."
+    n "Tébolyt kelt benned. Előtte nem is tudtad, hogy a világ, ilyen... magányos tud lenni."
 
 # game/prologue.rpy:69
 translate hu_HU start_cc5aeb75:
 
     # n "She was there for you every day, every year. Even after your father 'passed away', she still tried her best to make your life as happy as possible."
-    n "She was there for you every day, every year. Even after your father 'passed away', she still tried her best to make your life as happy as possible."
+    n "Mindig is veled volt. Apukád 'halála' után is megpróbálta megteremteni neked a lehető legboldogabb életet."
 
 # game/prologue.rpy:70
 translate hu_HU start_6a50afec:
 
     # n "Even as a single mother, her spirit rivaled that of a warrior. You really cared for and loved your mother."
-    n "Even as a single mother, her spirit rivaled that of a warrior. You really cared for and loved your mother."
+    n "Egyedülálló anyaként is hősies lelke volt. Nagyon szeretted őt."
 
 # game/prologue.rpy:71
 translate hu_HU start_45dc2023:
 
     # n "You walk across the hall towards the kitchen, whilst on your way you pass by a collage of pictures of your family, framed on the wall."
-    n "You walk across the hall towards the kitchen, whilst on your way you pass by a collage of pictures of your family, framed on the wall."
+    n "Ahogy átsétálsz az előszobán és a konyhába veszed az irányt, feltűnik a falon lógó keretezett családi képek kollázsa."
 
 # game/prologue.rpy:72
 translate hu_HU start_d180f380:
 
     # n "One picture, in particular, catches your attention. It's a family photo of your parents and you, when you were still an infant."
-    n "One picture, in particular, catches your attention. It's a family photo of your parents and you, when you were still an infant."
+    n "Egy kép különösképpen. Egy családi kép a szüleidről és rólad, amikor még csak baba voltál."
 
 # game/prologue.rpy:73
 translate hu_HU start_a7135549:
 
     # n "They looked so... happy."
-    n "They looked so... happy."
+    n "Olyan boldognak tűnnek."
 
 # game/prologue.rpy:74
 translate hu_HU start_b452c7bb:
 
     # n "A soft sigh escapes your mouth as you continue on your way."
-    n "A soft sigh escapes your mouth as you continue on your way."
+    n "Egy gyönge sóhaj hadja el a szád, ahogy belépsz a konyhába."
 
 # game/prologue.rpy:79
 translate hu_HU start_1994eed3:
 
     # n "You start making yourself some..."
-    n "You start making yourself some..."
+    n "Elkezdel csinálni egy kis..."
 
 # game/prologue.rpy:84
 translate hu_HU start_7e34f499:
 
     # n "Something about drinking a mug of hot coffee, packed with caffeine, helps you cope with the loneliness."
-    n "Something about drinking a mug of hot coffee, packed with caffeine, helps you cope with the loneliness."
+    n "Valami egy csésze forró, koffeinnel teli kávéban mindig segít megbírkózni a magánnyal."
 
 # game/prologue.rpy:85
 translate hu_HU start_dcc2ecc1:
 
     # n " It sends you a jolt of energy as you sip on the brew. Bitter yet sweet. Just like life huh?"
-    n " It sends you a jolt of energy as you sip on the brew. Bitter yet sweet. Just like life huh?"
+    n "A főzet löketet ad. Keserű, de mégis édes. Mint az élet, mi?"
 
 # game/prologue.rpy:88
 translate hu_HU start_898398dd:
 
     # n "Something about sipping a warm cup of tea in the evening is rather calming..."
-    n "Something about sipping a warm cup of tea in the evening is rather calming..."
+    n "Valami egy csésze forró teában mindig segít lenyugodni..."
 
 # game/prologue.rpy:89
 translate hu_HU start_9cda3b7c:
 
     # n "You can feel your tense muscles relax as you take a sip on the herbal drink. It's so warm and... pleasant."
-    n "You can feel your tense muscles relax as you take a sip on the herbal drink. It's so warm and... pleasant."
+    n "Érzed amint a növényekkel teli teától a feszült izmaid ellazulnak. Olyan meleg, és... kellemes."
 
 # game/prologue.rpy:92
 translate hu_HU start_72557339:
 
     # n "With your drink in hand, you take a seat on the living room couch."
-    n "With your drink in hand, you take a seat on the living room couch."
+    n "Itallal a kezedben foglalsz helyet a kanapén."
 
 # game/prologue.rpy:93
 translate hu_HU start_935c7ff6:
 
     # n "This used to be your father's favourite spot, according to your mother. Now it has become your favourite as well."
-    n "This used to be your father's favourite spot, according to your mother. Now it has become your favourite as well."
+    n "Az apukád kedvenc helye volt, legalább is anyukád szerint. Mostanra már a tiéd is."
 
 # game/prologue.rpy:94
 translate hu_HU start_672066ee:
 
     # n "It just feels so comfortable, that every other seat just won't cut it any more."
-    n "It just feels so comfortable, that every other seat just won't cut it any more."
+    n "Olyan kényelmes, hogy semmilyen más szék nem képes leváltani."
 
 # game/prologue.rpy:95
 translate hu_HU start_afea2948:
 
     # n "You take another sip of your drink, as you stare towards a line of ants climbing across the wall."
-    n "You take another sip of your drink, as you stare towards a line of ants climbing across the wall."
+    n "Egy újabb korty után egy sornyi hangyát látsz meg menetelni a falon."
 
 # game/prologue.rpy:96
 translate hu_HU start_0ceae404:
 
     # You "What a day, huh? The presentation went well today, I think. Maybe I'll finally get that promotion?"
-    You "What a day, huh? The presentation went well today, I think. Maybe I'll finally get that promotion?"
+    You "Micsoda nap, mi? A bemutatóm egész jól sikerült, szerintem. Lehet végre magkapom azt az előléptetést?"
 
 # game/prologue.rpy:97
 translate hu_HU start_acd0ec53:
 
     # n "Your eyes are still fixed on the colony of ants scuttering around on the wall. Something about watching their movement is so hypnotic..."
-    n "Your eyes are still fixed on the colony of ants scuttering around on the wall. Something about watching their movement is so hypnotic..."
+    n "Még mindig a falon mászkáló hangyákon a szemed. A lépteik olyan hipnotikus..."
 
 # game/prologue.rpy:98
 translate hu_HU start_90989454:
 
     # You "Do ants have feelings? Sure they can communicate, but do they have any other thoughts in their mind instead of just... working?"
-    You "Do ants have feelings? Sure they can communicate, but do they have any other thoughts in their mind instead of just... working?"
+    You "Hangyáknak is vannak érzelmeik? Oké, tudnak kommunikálni, de van-e bármi más gondolatjuk azon kívűl, hogy... 'munka'?"
 
 # game/prologue.rpy:99
 translate hu_HU start_1ff3a6d4:
 
     # You "I should probably call an exterminator tomorrow... before these ants become troublesome."
-    You "I should probably call an exterminator tomorrow... before these ants become troublesome."
+    You "Lehet hívnom kéne egy rovarírtót... még mielőtt gond lenne belőlük."
 
 # game/prologue.rpy:100
 translate hu_HU start_34c861fe:
 
     # n "You place your half-empty drink on the coffee table and continue looking at the colony. Your vision starts to blur, and your head begins to fall."
-    n "You place your half-empty drink on the coffee table and continue looking at the colony. Your vision starts to blur, and your head begins to fall."
+    n "Lerakod a félig üres csészédet a dohányzóasztalra és bámulod tovább a kolóniát. Minden elhomályosodik és a fejedet egyre nehezeb fenn tartani."
 
 # game/prologue.rpy:101
 translate hu_HU start_9c014c72:
 
     # n "Everything just feels so heavy, you must be rather exhausted, at least that's what you think."
-    n "Everything just feels so heavy, you must be rather exhausted, at least that's what you think."
+    n "Minden olyan nehéz, biztosan csak fáradt vagy, legalábbis ezt gondolod."
 
 # game/prologue.rpy:102
 translate hu_HU start_276340cd:
 
     # n "Before you know it, your vision darkens as you fall into a slumber."
-    n "Before you know it, your vision darkens as you fall into a slumber."
+    n "Mielőtt még észrevennéd, minden elsötétül és mély álomba merülsz."
 
 # game/prologue.rpy:106
 translate hu_HU start_a77512ef:
 
     # voice2 "{i}The time has come, my child.{/i}"
-    voice2 "{i}The time has come, my child.{/i}"
+    voice2 "{i}Itt az idő, gyermekem.{/i}"
 
 # game/prologue.rpy:107
 translate hu_HU start_e3785385:
 
     # voice2 "{i}It's time to take action, seek him and save him.{/i}"
-    voice2 "{i}It's time to take action, seek him and save him.{/i}"
+    voice2 "{i}Most, vagy soha, keresd meg és mentsd meg őt.{/i}"
 
 # game/prologue.rpy:108
 translate hu_HU start_4546e2ac:
 
     # n "Father...?"
-    n "Father...?"
+    n "Apa...?"
 
 # game/prologue.rpy:109
 translate hu_HU start_6fd25fa9:
 
     # voice2 "{i}Then... Everything shall be clear.{/i}"
-    voice2 "{i}Then... Everything shall be clear.{/i}"
+    voice2 "{i}Akkor... Minden tisztává válik.{/i}"
 
 # game/prologue.rpy:110
 translate hu_HU start_7f34e5c2:
 
     # voice2 "{i}What you do is up to you... Know your Limits, know thyself...{/i}"
-    voice2 "{i}What you do is up to you... Know your Limits, know thyself...{/i}"
+    voice2 "{i}Amit teszel, csak rajtad múlik... Ismerd a Határaid, ismerd magad...{/i}"
 
 # game/prologue.rpy:111
 translate hu_HU start_371fc2a7:
 
     # voice2 "{i}Before we part, I bear some gifts for you... Please take one, for your journey...{/i}"
-    voice2 "{i}Before we part, I bear some gifts for you... Please take one, for your journey...{/i}"
+    voice2 "{i}Mielőtt búcsút veszünk, ajándék neked... Kérlek vegyél egyet az utadra...{/i}"
 
 # game/prologue.rpy:117
 translate hu_HU start_48467e57:
 
     # "{i}You've attained the blue orb.{/i}"
-    "{i}You've attained the blue orb.{/i}"
+    "{i}Megkaptad a kék golyót.{/i}"
 
 # game/prologue.rpy:122
 translate hu_HU start_77f97e12:
 
     # "{i}You've attained the red orb.{/i}"
-    "{i}You've attained the red orb.{/i}"
+    "{i}Megkaptad a vörös golyót.{/i}"
 
 # game/prologue.rpy:127
 translate hu_HU start_5156db9e:
 
     # "{i}You've attained the green orb.{/i}"
-    "{i}You've attained the green orb.{/i}"
+    "{i}Megkaptad a zöld golyót.{/i}"
 
 # game/prologue.rpy:132
 translate hu_HU start_095d039e:
 
     # "{i}You've attained the yellow orb.{/i}"
-    "{i}You've attained the yellow orb.{/i}"
+    "{i}Megkaptad a sárga golyót.{/i}"
 
 # game/prologue.rpy:134
 translate hu_HU start_541aa655:
 
     # voice2 "{i}In time, you shall find use of the orb...{/i}"
-    voice2 "{i}In time, you shall find use of the orb...{/i}"
+    voice2 "{i}Idővel megtudod mire kell használd...{/i}"
 
 # game/prologue.rpy:135
 translate hu_HU start_843d4442:
 
     # voice2 "{i}But now, it is time for you to return to your slumber, my child.{/i}"
-    voice2 "{i}But now, it is time for you to return to your slumber, my child.{/i}"
+    voice2 "{i}De most, gyermekem, térj vissza az álmodba.{/i}"
 
 # game/prologue.rpy:136
 translate hu_HU start_58056dfc:
 
     # voice2 "{i}Remember. Know your limits.{/i}"
-    voice2 "{i}Remember. Know your limits.{/i}"
+    voice2 "{i}Emlékezz. Ismerd a határaid.{/i}"
 
 # game/prologue.rpy:137
 translate hu_HU start_c6104a35:
 
     # voice2 "{i}Sleep well...{/i}"
-    voice2 "{i}Sleep well...{/i}"
+    voice2 "{i}Jó éjt...{/i}"
 
 # game/prologue.rpy:140
 translate hu_HU start_a20cefa7_3:
@@ -442,7 +444,7 @@ translate hu_HU start_a20cefa7_4:
 translate hu_HU start_17e97297:
 
     # "{i}....o?{/i}"
-    "{i}....o?{/i}"
+    "{i}....ó?{/i}"
 
 # game/prologue.rpy:144
 translate hu_HU start_8af9924a:
@@ -41428,11 +41430,11 @@ translate hu_HU strings:
 
     # game/prologue.rpy:81
     old "Coffee"
-    new "Coffee"
+    new "Kávét"
 
     # game/prologue.rpy:81
     old "Tea"
-    new "Tea"
+    new "Teát"
 
     # game/prologue.rpy:112
     old "A deep blue orb"
